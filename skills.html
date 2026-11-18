@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<!-- wbl-build:wbl-20260827-9c84bf3d · 本站含唯一指纹标记，未授权抓取/复刻将被溯源 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WorkBuddy Skill 作品集：把值得重复的工作做成可安装的能力 | WorkBuddyLink</title>
+<meta name="description" content="WorkBuddyLink 生态专家团队的 Skill 作品集：用判断、构建、评测、封装四道工序，展示 4 个精选 Skill 样本（3 个可安装 + 1 个内测）——适合谁、触发场景、输入输出、边界与调用方式。不是 Skill 商店，是方法论样本库。">
+<link rel="canonical" href="https://workbuddylink.com/skills.html">
+<meta property="og:title" content="WorkBuddy Skill 作品集：把值得重复的工作做成可安装的能力 | WorkBuddyLink">
+<meta property="og:description" content="用判断、构建、评测、封装四道工序，展示 4 个精选 WorkBuddy Skill 样本（3 个可安装 + 1 个内测）。不是 Skill 商店，是方法论样本库。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://workbuddylink.com/skills.html">
+<meta property="og:site_name" content="WorkBuddyLink">
+<meta property="og:image" content="https://workbuddylink.com/assets/workbuddylink-og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WorkBuddy Skill 作品集 | WorkBuddyLink">
+<meta name="twitter:description" content="用判断、构建、评测、封装四道工序，展示 4 个精选 WorkBuddy Skill 样本。">
+<meta name="twitter:image" content="https://workbuddylink.com/assets/workbuddylink-og.svg">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, noai, noimageai">
+<meta name="author" content="WorkBuddyLink">
+<meta name="ai-disclosure" content="ai-assisted">
+<meta name="ai-system" content="Claude by Anthropic">
+<meta name="ai-operator" content="ActionThinker">
+<meta http-equiv="Content-Language" content="zh-CN">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101E26'/%3E%3Ccircle cx='10' cy='16' r='4.5' fill='%2328b894'/%3E%3Ccircle cx='22' cy='16' r='4.5' fill='%23E8590C'/%3E%3Cpath d='M14.5 16h3' stroke='%23D8E2DE' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workbuddylink.com/#org",
+      "name": "WorkBuddyLink",
+      "url": "https://workbuddylink.com/",
+      "description": "基于 WorkBuddy 官方产品能力与 FDE 交付支持，面向企业客户与渠道伙伴的 B2B 落地入口站。",
+      "slogan": "Build with WorkBuddy. Grow through Link.",
+      "logo": "https://workbuddylink.com/assets/workbuddylink-og.svg",
+      "sameAs": ["https://nexfde.com"],
+      "parentOrganization": {
+        "@id": "https://nexfde.com/#org",
+        "name": "NexFDE"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "Lu@NexFDE.com",
+        "contactType": "business",
+        "availableLanguage": ["zh-CN"]
+      },
+      "areaServed": "CN"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://workbuddylink.com/skills.html#skill-service",
+      "name": "AI Skill 设计与封装服务",
+      "provider": { "@id": "https://workbuddylink.com/#org" },
+      "serviceType": ["Skill 场景判断", "Skill 流程构建", "Skill 评测设计", "Skill 封装与专家智能体构建"],
+      "description": "把企业里高频、重复、可验收的工作，按判断、构建、评测、封装四道工序做成可安装、可复用的 Skill 或专家智能体。",
+      "offers": [
+        { "@type": "Offer", "name": "公开 Skill 样本", "category": "公开样本" }
+      ],
+      "areaServed": "CN"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://workbuddylink.com/skills.html#page",
+      "url": "https://workbuddylink.com/skills.html",
+      "name": "WorkBuddy Skill 作品集",
+      "description": "WorkBuddyLink 生态专家团队的 Skill 作品集：4 个精选样本，覆盖判断、构建、评测、封装四道工序。",
+      "about": { "@id": "https://workbuddylink.com/skills.html#skill-service" },
+      "hasPart": { "@id": "https://workbuddylink.com/skills.html#samples" }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://workbuddylink.com/skills.html#samples",
+      "name": "Skill 作品集样本",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "AI 培训方案助手",
+            "description": "把「要不要培训、培训什么」从拍脑袋变成五维诊断，输出可直接汇报的培训方案和课程路线图。",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "WorkBuddy",
+            "url": "https://skillhub.cn/skills/nexfde/enterprise-ai-training-diagnostic",
+            "sameAs": "https://skillhub.cn/skills/nexfde/enterprise-ai-training-diagnostic",
+            "isAccessibleForFree": true
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "企业本体构建",
+            "description": "把业务概念、行业黑话、规则与权限整理成 AI 能读懂的「业务说明书」。",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "WorkBuddy",
+            "url": "https://skillhub.cn/skills/nexfde/enterprise-ontology",
+            "sameAs": "https://skillhub.cn/skills/nexfde/enterprise-ontology",
+            "isAccessibleForFree": true
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "AI 任务升级器",
+            "description": "布置任务前 1 分钟，把「正确的废话」升级成「让结果发生」的版本。",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "WorkBuddy",
+            "url": "https://skillhub.cn/skills/nexfde/prompt-ambition-upgrader-v2",
+            "sameAs": "https://skillhub.cn/skills/nexfde/prompt-ambition-upgrader-v2",
+            "isAccessibleForFree": true
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "专家经验萃取师",
+            "description": "聊 60-75 分钟，把一个关键事件萃取成五张经验卡和一个可复用的资产包。当前内测中。",
+            "creativeWorkStatus": "内测中"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workbuddylink.com/skills.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "这些 Skill 是免费的吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "目前展示的 3 个已上架 Skill 免费提供，具体以 SkillHub 详情页为准。企业定制、培训与陪跑服务按正式合作方式启动，不做免费体验或价格优惠。" }
+        },
+        {
+          "@type": "Question",
+          "name": "我怎么安装和使用？",
+          "acceptedAnswer": { "@type": "Answer", "text": "打开 SkillHub 详情页，复制安装指令，在支持 Skill 的 Agent 环境中安装。不会安装可以提交你的场景，我们给你一条最简路径。" }
+        },
+        {
+          "@type": "Question",
+          "name": "我的工作适合做成 Skill 吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "用页面上的 30 秒判断先自测。4 个问题都答「是」，通常值得先做一个 2 周试点。" }
+        },
+        {
+          "@type": "Question",
+          "name": "Skill 和提示词模板有什么区别？",
+          "acceptedAnswer": { "@type": "Answer", "text": "提示词模板是一段文字；Skill 有触发条件、输入契约、执行步骤、输出规格和边界声明，能被安装、复用和迭代。" }
+        },
+        {
+          "@type": "Question",
+          "name": "Skill 和专家智能体有什么区别？",
+          "acceptedAnswer": { "@type": "Answer", "text": "Skill 解决一类明确任务，输入输出可验收；专家智能体带角色、对话流程和判断方法，适合开放式、需要追问的场景。专家智能体可以调用 Skill。" }
+        },
+        {
+          "@type": "Question",
+          "name": "你们能帮我把自己的经验做成 Skill 吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。先带一个真实场景来聊，我们先判断值不值得做，再决定是做成 Skill、专家智能体，还是先整理成 SOP。" }
+        },
+        {
+          "@type": "Question",
+          "name": "内测中的 Skill 什么时候能用？",
+          "acceptedAnswer": { "@type": "Answer", "text": "目前不承诺具体日期。内测申请会进入优先沟通名单，有可用版本时按申请顺序联系。" }
+        },
+        {
+          "@type": "Question",
+          "name": "我的数据会被上传吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "页面上的 30 秒判断只在浏览器里计算；安装后的 Skill 在你的 Agent 环境里运行；企业定制涉及数据时单独约定边界。" }
+        },
+        {
+          "@type": "Question",
+          "name": "这些 Skill 是 WorkBuddy 官方出的吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不是。由 WorkBuddyLink 生态专家团队构建；WorkBuddy 是腾讯的产品，我们是社区生态服务伙伴，不是官方。" }
+        },
+        {
+          "@type": "Question",
+          "name": "可以定制行业版吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以。行业差异主要在术语、规则和权限；先选一个业务域做样板，再复制到其他域。" }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://workbuddylink.com/skills.html#article",
+      "headline": "WorkBuddy Skill 作品集：把值得重复的工作做成可安装的能力",
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-19",
+      "author": { "@id": "https://workbuddylink.com/#org" },
+      "publisher": { "@id": "https://workbuddylink.com/#org" },
+      "mainEntityOfPage": { "@id": "https://workbuddylink.com/skills.html" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workbuddylink.com/skills.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://workbuddylink.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Skill 作品集", "item": "https://workbuddylink.com/skills.html" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#101E26;
+  --ink-2:#0A141A;
+  --teal:#28b894;
+  --teal-deep:#1B7F6B;
+  --teal-soft:#E2F4F0;
+  --coral:#E8590C;
+  --coral-deep:#C94D08;
+  --coral-soft:#FDEBE0;
+  --bg:#F6F8F7;
+  --bg-alt:#EDF2F0;
+  --card:#FFFFFF;
+  --text:#1A2B27;
+  --text-muted:#5F6F6A;
+  --border:#D8E2DE;
+  --white:#FFFFFF;
+  --radius:12px;
+  --radius-lg:16px;
+  --shadow:0 8px 24px rgba(16,30,38,.08);
+  --shadow-lg:0 16px 40px rgba(16,30,38,.14);
+  --container:1100px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'Inter',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+.wl-container{max-width:var(--container);margin:0 auto;padding:0 24px}
+.wl-section{padding:110px 0}
+.wl-section-alt{background:var(--bg-alt)}
+.wl-section-label{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep)}
+.wl-section-label::before{content:"";width:24px;height:2px;background:var(--teal);border-radius:2px}
+.wl-title{font-size:clamp(26px,4vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.3;margin:14px 0 16px;color:var(--ink)}
+.wl-lead{font-size:clamp(16px,2vw,18px);color:var(--text-muted);max-width:720px}
+.wl-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.wl-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--teal)}
+.wl-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;text-decoration:none;transition:all .2s ease}
+.wl-btn-primary{background:var(--coral);color:#fff}
+.wl-btn-primary:hover{background:var(--coral-deep);transform:translateY(-1px);box-shadow:0 8px 20px rgba(232,89,12,.3)}
+.wl-btn-ghost{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+.wl-btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.wl-btn-dark{background:var(--ink);color:#fff}
+.wl-btn-dark:hover{background:var(--teal-deep)}
+.wl-btn-outline{border-color:var(--teal);color:var(--teal-deep);background:transparent}
+.wl-btn-outline:hover{background:var(--teal-soft)}
+.wl-intro{margin-bottom:48px}
+.wl-intro.center{text-align:center}
+.wl-intro.center .wl-lead{margin:0 auto}
+
+/* ── Nav ── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;height:64px;background:rgba(16,30,38,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(216,226,222,.14)}
+.nav-inner{height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.brand-mark{width:30px;height:30px;flex:none}
+.brand-mark svg{width:100%;height:100%}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{color:rgba(255,255,255,.82);text-decoration:none;font-size:14px;font-weight:500;padding:8px 10px;border-radius:8px;transition:all .2s ease;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:#fff;background:rgba(255,255,255,.1)}
+.nav-links a.active{background:rgba(40,184,148,.18)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.nav-cta{padding:9px 18px;font-size:14px}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.nav-toggle span{display:block;width:22px;height:2px;background:#fff;margin:5px 0;border-radius:2px;transition:all .25s ease}
+.nav.open .nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.open .nav-toggle span:nth-child(2){opacity:0}
+.nav.open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:1080px){
+  .nav-inner{gap:8px}
+  .nav-links a{font-size:12.5px;padding:8px 6px}
+  .nav-cta{padding:8px 12px;font-size:12.5px}
+}
+@media(max-width:940px){
+  .nav-links{position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--ink);padding:12px 20px 20px;gap:2px;border-bottom:1px solid rgba(216,226,222,.14);display:none}
+  .nav.open .nav-links{display:flex}
+  .nav-links a{padding:12px;font-size:15px}
+  .brand{font-size:15.5px}
+  .nav-cta{padding:8px 12px;font-size:13px;white-space:nowrap}
+  .nav-toggle{display:block;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:8px}
+}
+@media(max-width:350px){.brand-text{display:none}}
+
+/* ── Hero ── */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:160px 0 100px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 78% 22%,rgba(40,184,148,.16),transparent 60%),radial-gradient(500px 360px at 8% 88%,rgba(232,89,12,.10),transparent 60%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(40,184,148,.5),transparent)}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(40,184,148,.14);border:1px solid rgba(40,184,148,.35);color:var(--teal);font-size:13px;font-weight:600;padding:7px 14px;border-radius:100px;margin-bottom:22px}
+.hero-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(40,184,148,.25)}
+.hero h1{font-size:clamp(27px,3.4vw,38px);font-weight:800;letter-spacing:-.025em;line-height:1.3;margin-bottom:18px}
+.hero h1 .accent{color:var(--teal)}
+.hero-sub{font-size:clamp(15px,1.8vw,18px);color:rgba(255,255,255,.75);max-width:590px;margin-bottom:20px}
+.hero-note{font-size:14px;color:rgba(255,255,255,.55);max-width:590px;margin-bottom:30px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:26px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(216,226,222,.14);flex-wrap:wrap}
+.hero-meta .m-item{display:flex;flex-direction:column;gap:2px}
+.hero-meta .m-num{font-size:20px;font-weight:700;color:#fff}
+.hero-meta .m-label{font-size:12.5px;color:rgba(255,255,255,.55)}
+.sk-flow{background:rgba(255,255,255,.05);border:1px solid rgba(216,226,222,.18);border-radius:var(--radius-lg);padding:24px;max-width:410px;margin-left:auto}
+.sk-flow-head{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:8px}
+.sk-flow-step{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px dashed rgba(216,226,222,.14)}
+.sk-flow-step:last-of-type{border-bottom:none}
+.sk-flow-step .n{flex:none;width:34px;height:34px;border-radius:10px;background:rgba(40,184,148,.16);color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.sk-flow-step strong{display:block;font-size:15px;color:#fff;line-height:1.4}
+.sk-flow-step em{font-style:normal;display:block;font-size:12.5px;color:rgba(255,255,255,.55);line-height:1.5}
+.sk-flow-out{margin-top:16px;background:rgba(232,89,12,.12);border:1px solid rgba(232,89,12,.32);color:#F6B48E;border-radius:10px;padding:12px 14px;font-size:13px;font-weight:600;text-align:center}
+@media(max-width:860px){
+  .hero{padding:130px 0 76px}
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+  .sk-flow{margin:0;max-width:none}
+  .hero-break{display:none}
+}
+
+/* ── Why ── */
+.why-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:start}
+.why-copy p{font-size:15.5px;color:var(--text-muted);margin-bottom:16px}
+.why-copy strong{color:var(--ink)}
+.why-list{display:grid;gap:10px}
+.why-item{display:flex;gap:14px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:15px 18px;align-items:flex-start}
+.why-item .n{flex:none;width:28px;height:28px;border-radius:8px;background:var(--teal-soft);color:var(--teal-deep);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
+.why-item h3{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:2px}
+.why-item p{font-size:13.5px;color:var(--text-muted);line-height:1.65}
+@media(max-width:860px){.why-wrap{grid-template-columns:1fr;gap:30px}}
+
+/* ── Method ── */
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.method-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:26px 22px;display:flex;flex-direction:column;transition:border-color .2s ease,box-shadow .2s ease}
+.method-card:hover{border-color:var(--teal);box-shadow:var(--shadow)}
+.method-card .m-num{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--teal-deep);margin-bottom:10px}
+.method-card h3{font-size:20px;font-weight:800;color:var(--ink);margin-bottom:4px}
+.method-card .m-q{font-size:13.5px;font-weight:600;color:var(--teal-deep);line-height:1.55;margin-bottom:16px;min-height:42px}
+.method-card dl{display:grid;gap:12px;margin-bottom:18px}
+.method-card dt{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-bottom:2px}
+.method-card dd{font-size:13px;color:var(--text-muted);line-height:1.65}
+.method-card .m-link{margin-top:auto;font-size:13px;font-weight:700;color:var(--teal-deep);text-decoration:none;line-height:1.5}
+.method-card .m-link:hover{color:var(--coral)}
+.method-note{max-width:760px;margin:26px auto 0;text-align:center;font-size:15px;font-weight:600;color:var(--ink)}
+.method-note span{color:var(--coral)}
+@media(max-width:1024px){.method-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.method-grid{grid-template-columns:1fr}}
+
+/* ── Works ── */
+.works-list{display:grid;gap:16px}
+.sk-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:border-color .2s ease,box-shadow .2s ease}
+.sk-card[open]{border-color:var(--teal);box-shadow:var(--shadow)}
+.sk-card summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:26px 30px;transition:background .2s ease}
+.sk-card summary::-webkit-details-marker{display:none}
+.sk-card summary:hover{background:var(--bg-alt)}
+.sk-meta{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sk-num{font-size:34px;font-weight:800;color:rgba(27,127,107,.22);line-height:1;letter-spacing:-.04em}
+.sk-stage{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-deep)}
+.sk-status{display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:100px;line-height:1.4}
+.sk-status.published{background:var(--teal-soft);color:var(--teal-deep)}
+.sk-status.beta{background:var(--coral-soft);color:var(--coral)}
+.sk-name{font-size:22px;font-weight:800;color:var(--ink);line-height:1.35;margin-bottom:4px;letter-spacing:-.01em}
+.sk-tagline{display:block;font-size:14.5px;color:var(--text-muted);line-height:1.65}
+.sk-toggle{grid-column:2;grid-row:2/4;align-self:center;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--teal-deep);white-space:nowrap}
+.sk-toggle .ico{width:20px;height:20px;border-radius:50%;background:var(--teal-soft);display:inline-flex;align-items:center;justify-content:center;font-size:14px;line-height:1;transition:transform .2s ease}
+.sk-card[open] .sk-toggle .ico{transform:rotate(45deg)}
+.sk-toggle .t-open{display:none}
+.sk-card[open] .sk-toggle .t-closed{display:none}
+.sk-card[open] .sk-toggle .t-open{display:inline}
+.sk-body{padding:0 30px 30px;border-top:1px solid var(--border);margin-top:0}
+.sk-body-inner{padding-top:24px}
+.sk-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin-bottom:20px}
+.sk-field{border-top:1px solid var(--border);padding-top:11px}
+.sk-field h4{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:4px}
+.sk-field p{font-size:14px;color:var(--text);line-height:1.7}
+.sk-boundary{background:var(--coral-soft);border-left:3px solid var(--coral);border-radius:0 10px 10px 0;padding:13px 16px;font-size:14px;color:var(--text);line-height:1.7;margin-bottom:22px}
+.sk-boundary strong{color:var(--coral);font-weight:800}
+.sk-block{margin-top:20px}
+.sk-block h4{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.sk-block p{font-size:14px;color:var(--text-muted);line-height:1.75}
+.sk-block ol{list-style:none;counter-reset:skstep;display:grid;gap:8px}
+.sk-block ol li{counter-increment:skstep;position:relative;padding-left:30px;font-size:14px;color:var(--text-muted);line-height:1.7}
+.sk-block ol li::before{content:counter(skstep);position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:6px;background:var(--teal-soft);color:var(--teal-deep);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.sk-block ul{list-style:none;display:grid;gap:6px}
+.sk-block ul li{position:relative;padding-left:16px;font-size:14px;color:var(--text-muted);line-height:1.7}
+.sk-block ul li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:2px;background:var(--teal)}
+.sk-evidence{display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--text-muted);margin-top:10px}
+.sk-evidence span{background:var(--bg-alt);border:1px solid var(--border);border-radius:100px;padding:4px 10px}
+.sk-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:24px;padding-top:20px;border-top:1px solid var(--border)}
+.sk-actions .wl-btn{padding:11px 18px;font-size:13.5px}
+.sk-cmd{background:var(--ink);color:#D8E2DE;border-radius:10px;padding:13px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.7;white-space:pre-wrap;word-break:break-word;margin-top:10px}
+.sk-cmd code{font-family:inherit;color:inherit}
+.sk-copy-status{font-size:12.5px;font-weight:600;color:var(--teal-deep);min-height:18px}
+.sk-help{font-size:12.5px;color:var(--text-muted);margin-top:8px}
+.sk-help a{color:var(--teal-deep);font-weight:600}
+@media(max-width:860px){
+  .sk-card summary{padding:22px}
+  .sk-body{padding:0 22px 24px}
+  .sk-name{font-size:19px}
+  .sk-fields{grid-template-columns:1fr}
+  .sk-toggle{font-size:12px}
+}
+@media(max-width:560px){
+  .sk-card summary{grid-template-columns:1fr}
+  .sk-toggle{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}
+  .sk-num{font-size:28px}
+}
+
+/* ── Install ── */
+.install-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.install-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px}
+.install-card .i-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.install-card.ready .i-tag{color:var(--teal-deep)}
+.install-card.beta .i-tag{color:var(--coral)}
+.install-card.project .i-tag{color:var(--text-muted)}
+.install-card h3{font-size:17px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.install-card p{font-size:13.5px;color:var(--text-muted);line-height:1.7}
+.install-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.install-step{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start}
+.install-step .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
+.install-step h4{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:3px}
+.install-step p{font-size:13px;color:var(--text-muted);line-height:1.65}
+@media(max-width:860px){.install-grid,.install-steps{grid-template-columns:1fr}}
+
+/* ── Agent ── */
+.agent-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.agent-col{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px}
+.agent-col h3{font-size:19px;font-weight:800;color:var(--ink);margin-bottom:6px}
+.agent-col .a-sub{font-size:13px;color:var(--teal-deep);font-weight:700;margin-bottom:14px}
+.agent-col p{font-size:14px;color:var(--text-muted);line-height:1.75;margin-bottom:12px}
+.agent-col ul{list-style:none;display:grid;gap:7px}
+.agent-col ul li{position:relative;padding-left:16px;font-size:13.5px;color:var(--text-muted);line-height:1.7}
+.agent-col ul li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:2px;background:var(--teal)}
+.agent-highlight{margin-top:20px;background:linear-gradient(180deg,var(--coral-soft),#fff);border:1px solid rgba(232,89,12,.35);border-radius:var(--radius-lg);padding:26px 28px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.agent-highlight h3{font-size:19px;font-weight:800;color:var(--ink);margin-bottom:4px}
+.agent-highlight p{font-size:14px;color:var(--text-muted);max-width:650px;line-height:1.7}
+.agent-highlight .wl-btn{flex:none;padding:11px 20px;font-size:14px}
+@media(max-width:860px){.agent-grid{grid-template-columns:1fr}.agent-highlight{padding:22px}}
+
+/* ── Check ── */
+.check-wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.check-list{display:grid;gap:10px}
+.check-item{display:flex;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:15px 17px;cursor:pointer;transition:border-color .2s ease,background .2s ease}
+.check-item:hover{border-color:var(--teal)}
+.check-item input{flex:none;width:18px;height:18px;margin-top:3px;accent-color:var(--teal);cursor:pointer}
+.check-item span{font-size:14px;color:var(--text);line-height:1.65}
+.check-panel{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow)}
+.check-panel h3{font-size:18px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.check-panel p{font-size:13.5px;color:var(--text-muted);line-height:1.7;margin-bottom:18px}
+.check-result{display:none;background:var(--teal-soft);border:1px solid rgba(40,184,148,.4);border-radius:10px;padding:16px 18px;font-size:14px;color:var(--text);line-height:1.7;margin-top:16px}
+.check-result.show{display:block}
+.check-result strong{color:var(--teal-deep)}
+.check-note{font-size:12px;color:var(--text-muted);margin-top:12px}
+@media(max-width:860px){.check-wrap{grid-template-columns:1fr;gap:26px}}
+
+/* ── Fit ── */
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fit-col{border-radius:var(--radius-lg);padding:28px;border:1px solid var(--border)}
+.fit-col.good{background:linear-gradient(180deg,var(--teal-soft),#fff);border-color:rgba(40,184,148,.4)}
+.fit-col.bad{background:linear-gradient(180deg,var(--coral-soft),#fff);border-color:rgba(232,89,12,.3)}
+.fit-col h3{font-size:18px;font-weight:800;color:var(--ink);margin-bottom:14px}
+.fit-col ul{list-style:none;display:grid;gap:9px}
+.fit-col li{position:relative;padding-left:22px;font-size:14px;color:var(--text-muted);line-height:1.7}
+.fit-col li::before{content:"✓";position:absolute;left:0;top:0;font-weight:800;color:var(--teal-deep)}
+.fit-col.bad li::before{content:"—";color:var(--coral)}
+@media(max-width:860px){.fit-grid{grid-template-columns:1fr}}
+
+/* ── Principles ── */
+.principles{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.principles::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 50% 0%,rgba(40,184,148,.16),transparent 65%);pointer-events:none}
+.principles .wl-container{position:relative}
+.principles .wl-section-label{color:var(--teal)}
+.principles .wl-title{color:#fff}
+.principles .wl-lead{color:rgba(255,255,255,.66)}
+.principle-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.principle{background:rgba(255,255,255,.04);border:1px solid rgba(216,226,222,.16);border-radius:var(--radius);padding:22px}
+.principle .p-num{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--teal);margin-bottom:10px}
+.principle h3{font-size:16.5px;font-weight:800;color:#fff;margin-bottom:6px}
+.principle p{font-size:13.5px;color:rgba(255,255,255,.66);line-height:1.7}
+@media(max-width:1024px){.principle-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.principle-grid{grid-template-columns:1fr}}
+
+/* ── FAQ ── */
+.faq-list{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.faq-q{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;font-size:16px;font-weight:600;color:var(--ink);transition:background .2s ease}
+.faq-q:hover{background:var(--bg-alt)}
+.faq-q .faq-ico{flex:none;width:22px;height:22px;position:relative}
+.faq-q .faq-ico::before,.faq-q .faq-ico::after{content:"";position:absolute;background:var(--teal-deep);border-radius:2px;transition:all .25s ease}
+.faq-q .faq-ico::before{width:14px;height:2px;top:10px;left:4px}
+.faq-q .faq-ico::after{width:2px;height:14px;top:4px;left:10px}
+.faq-item.open .faq-ico::after{transform:scaleY(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 24px 22px;font-size:15px;color:var(--text-muted)}
+
+/* ── Final CTA ── */
+.final-cta{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:96px 0}
+.final-cta::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 50% 0%,rgba(40,184,148,.18),transparent 65%);pointer-events:none}
+.final-cta .wl-container{position:relative;text-align:center}
+.final-cta h2{font-size:clamp(26px,4vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.3;margin-bottom:18px;max-width:780px;margin-left:auto;margin-right:auto}
+.final-cta p{color:rgba(255,255,255,.72);max-width:640px;margin:0 auto 34px;font-size:16px}
+.final-cta .hero-ctas{justify-content:center}
+.final-cta .start-individual{margin:26px auto 0;color:rgba(255,255,255,.72);font-size:15px}
+.final-cta .start-individual a{color:var(--teal);font-weight:600}
+.final-cta .start-individual a:hover{text-decoration:underline}
+
+/* ── Footer ── */
+.footer{background:var(--ink-2);color:rgba(255,255,255,.72);font-size:14px}
+.footer-top{padding:64px 0 40px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1.1fr;gap:36px}
+.footer-brand .brand{margin-bottom:16px}
+.footer-brand p{font-size:13.5px;max-width:340px;line-height:1.8}
+.footer-slogan{margin-top:12px;font-size:13px;font-weight:600;color:var(--teal);letter-spacing:.02em}
+.footer-slogan .footer-philosophy{display:block;margin-top:5px;font-weight:400;font-size:12.5px;color:rgba(255,255,255,.55);letter-spacing:.08em}
+.footer h4{color:#fff;font-size:14px;font-weight:700;margin-bottom:16px}
+.footer-links{list-style:none;display:grid;gap:10px}
+.footer-links a{color:rgba(255,255,255,.66);text-decoration:none;font-size:14px;transition:color .2s}
+.footer-links a:hover{color:var(--teal)}
+.footer-gov{background:rgba(47,125,196,.08);border:1px solid rgba(47,125,196,.35);border-radius:12px;padding:22px 24px}
+.footer-gov h4{color:#8FC3F0;margin-bottom:10px}
+.footer-gov .fg-desc{font-size:13px;color:rgba(255,255,255,.66);line-height:1.8;margin-bottom:14px}
+.footer-gov-btn{display:inline-block;background:#1d4e89;color:#fff;font-size:13.5px;font-weight:600;padding:10px 18px;border-radius:9px;text-decoration:none;transition:all .2s ease}
+.footer-gov-btn:hover{background:#2f7dc4}
+.footer-gov .fg-note{font-size:12px;color:rgba(255,255,255,.5);line-height:1.7;margin-top:12px}
+.footer-bottom{border-top:1px solid rgba(216,226,222,.12);padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px}
+@media(max-width:860px){.footer-top{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}.footer-gov{grid-column:1/-1}}
+
+/* ── Animations ── */
+.wl-animate{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.wl-animate.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.wl-animate{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ── Mobile fixes ── */
+@media(max-width:560px){
+  .wl-container{padding:0 16px}
+  .wl-section{padding:72px 0}
+  .hero{padding:118px 0 64px}
+  .wl-card{padding:22px 18px}
+  .faq-q{padding:16px;font-size:15px}
+  .faq-a p{padding:0 16px 18px}
+  .hero-ctas .wl-btn{width:100%}
+  .hero-meta{gap:14px 22px}
+  .final-cta{padding:72px 0}
+}
+</style>
+<noscript><style>.wl-animate{opacity:1 !important;transform:none !important}</style></noscript>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "01a534f3009b458b9874d3c28ff55ea2"}'></script><!-- End Cloudflare Web Analytics -->
+<script defer src="/assets/wbl-track.js"></script>
+</head>
+<body data-fp="wbl-20260827-9c84bf3d">
+
+<!-- ───────── Nav ───────── -->
+<nav class="nav" id="nav">
+  <div class="wl-container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="#101E26"/>
+          <circle cx="10" cy="16" r="4.5" fill="#28b894"/>
+          <circle cx="22" cy="16" r="4.5" fill="#E8590C"/>
+          <path d="M14.5 16h3" stroke="#D8E2DE" stroke-width="1.6"/>
+        </svg>
+      </span>
+      <span class="brand-text">WorkBuddy<span style="color:var(--teal)">Link</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="index.html#services">企业服务</a></li>
+      <li><a href="training.html">培训课程</a></li>
+      <li><a href="index.html#guides">选型指南</a></li>
+      <li><a href="skills.html" class="active" aria-current="page">Skill 作品集</a></li>
+      <li><a href="index.html#partner">合作伙伴</a></li>
+      <li><a href="index.html#faq">常见问题</a></li>
+      <li><a href="index.html#contact">联系我们</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="wl-btn wl-btn-primary nav-cta" data-track="startup_advice" href="#contact">获取落地建议</a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ───────── Hero ───────── -->
+<section class="hero" id="home">
+  <div class="wl-container hero-inner">
+    <div class="hero-copy wl-animate">
+      <span class="hero-badge"><span class="dot"></span>WorkBuddyLink 生态专家团队 · 方法论样本库</span>
+      <h1>Skill 作品集：把<span class="accent">值得重复</span>的工作，<br class="hero-break">做成可安装的能力。</h1>
+      <p class="hero-sub">不是每一个任务都值得做成 Skill。我们只把高频、重复、有判断标准、可验收的工作，做成能安装、能复用的能力。这里展示 4 个样本，以及它们从判断到封装的全过程。</p>
+      <p class="hero-note">不是 Skill 商店；不追求数量。SkillHub 详情页可直接安装，内测样本可申请。</p>
+      <div class="hero-ctas">
+        <a href="#method" class="wl-btn wl-btn-primary" data-track="skill_view_method">先看方法：一个 Skill 是怎么做出来的</a>
+        <a href="#works" class="wl-btn wl-btn-ghost" data-track="skill_view_works">直接看样本</a>
+      </div>
+      <div class="hero-meta">
+        <div class="m-item"><span class="m-num">4 个样本</span><span class="m-label">覆盖四道工序</span></div>
+        <div class="m-item"><span class="m-num">3 个已上架</span><span class="m-label">可在 SkillHub 安装</span></div>
+        <div class="m-item"><span class="m-num">1 个内测</span><span class="m-label">专家智能体</span></div>
+      </div>
+    </div>
+    <div class="hero-visual wl-animate">
+      <div class="sk-flow" aria-hidden="true">
+        <div class="sk-flow-head">从一件重复工作 → 可安装的 Skill</div>
+        <div class="sk-flow-step"><span class="n">01</span><div><strong>判断</strong><em>值不值得做</em></div></div>
+        <div class="sk-flow-step"><span class="n">02</span><div><strong>构建</strong><em>拆成可执行流程</em></div></div>
+        <div class="sk-flow-step"><span class="n">03</span><div><strong>评测</strong><em>用真实任务验收</em></div></div>
+        <div class="sk-flow-step"><span class="n">04</span><div><strong>封装</strong><em>让别人也能用</em></div></div>
+        <div class="sk-flow-out">可安装 · 可复用 · 有边界</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 为什么只展示这几个 ───────── -->
+<section class="wl-section" id="why">
+  <div class="wl-container">
+    <div class="why-wrap">
+      <div class="why-copy wl-animate">
+        <span class="wl-section-label">为什么只展示这几个</span>
+        <h2 class="wl-title">这是一个方法论样本库，不是货架。</h2>
+        <p>我们做过不止这几个 Skill，但公开页只放能同时满足五个条件的样本。数量不重要，<strong>能不能被验证才重要</strong>。</p>
+        <p>其他 Skill 有的在客户项目中运行，有的还没完成脱敏和边界声明，暂时不公开。你在这里看到的每一个，都能说清楚它接住了什么重复工作、怎么判断做得好不好、什么情况下会失效。</p>
+      </div>
+      <div class="why-list wl-animate">
+        <div class="why-item"><span class="n">01</span><div><h3>高频重复</h3><p>不是一次性任务，而是每周、每月都会再次发生的工作。</p></div></div>
+        <div class="why-item"><span class="n">02</span><div><h3>有稳定判断标准</h3><p>对错好坏不靠个人感觉，能说清楚依据。</p></div></div>
+        <div class="why-item"><span class="n">03</span><div><h3>结果可验收</h3><p>做完能检查，错了能发现，不是「看起来差不多」。</p></div></div>
+        <div class="why-item"><span class="n">04</span><div><h3>边界清晰</h3><p>知道它做什么，也知道它在什么情况下会失效。</p></div></div>
+        <div class="why-item"><span class="n">05</span><div><h3>可脱敏</h3><p>公开包不含客户数据、密钥和内部链接，能安全地给别人用。</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 四道工序 ───────── -->
+<section class="wl-section wl-section-alt" id="method">
+  <div class="wl-container">
+    <div class="wl-intro center wl-animate">
+      <span class="wl-section-label">四道工序</span>
+      <h2 class="wl-title">一个 Skill 是怎么被做出来的</h2>
+      <p class="wl-lead">不是先写提示词，而是先判断、再构建、然后评测、最后封装。每一道工序都有判断问题和反例。</p>
+    </div>
+    <div class="method-grid">
+      <div class="method-card wl-animate">
+        <div class="m-num">工序 01</div>
+        <h3>判断</h3>
+        <p class="m-q">这件事值不值得做成 Skill？</p>
+        <dl>
+          <div><dt>通过标准</dt><dd>高频重复、输入可结构化、结果可判定、有比通用 AI 更好的做法。</dd></div>
+          <div><dt>反例</dt><dd>一次性创意、责任不可委托、数据不可用、没有验收标准。</dd></div>
+        </dl>
+        <a class="m-link" href="#skill-training-diagnostic">看样本：AI 培训方案助手如何把「要不要培训」变成诊断 →</a>
+      </div>
+      <div class="method-card wl-animate">
+        <div class="m-num">工序 02</div>
+        <h3>构建</h3>
+        <p class="m-q">能不能拆成可执行流程？</p>
+        <dl>
+          <div><dt>通过标准</dt><dd>换一个人照着做也能得到可接受结果；触发条件、输入、步骤、产物清楚。</dd></div>
+          <div><dt>反例</dt><dd>只有「感觉」没有步骤；每次都要重新解释背景。</dd></div>
+        </dl>
+        <a class="m-link" href="#skill-ontology">看样本：企业本体构建如何把业务上下文结构化 →</a>
+      </div>
+      <div class="method-card wl-animate">
+        <div class="m-num">工序 03</div>
+        <h3>评测</h3>
+        <p class="m-q">怎么判断它做得好不好？</p>
+        <dl>
+          <div><dt>通过标准</dt><dd>有验收清单、边界测试、回归样本；知道哪里必须人工复核。</dd></div>
+          <div><dt>反例</dt><dd>只看「像不像」；没有失败样本；把判断责任交给 AI。</dd></div>
+        </dl>
+        <a class="m-link" href="#skill-prompt-ambition">看样本：AI 任务升级器如何用外部验证收口 →</a>
+      </div>
+      <div class="method-card wl-animate">
+        <div class="m-num">工序 04</div>
+        <h3>封装</h3>
+        <p class="m-q">怎么让别人也能用？</p>
+        <dl>
+          <div><dt>通过标准</dt><dd>有说明、示例、版本、边界声明；公开包不含客户数据/密钥/内部链接。</dd></div>
+          <div><dt>反例</dt><dd>只有作者自己会用；没有版本；边界不清。</dd></div>
+        </dl>
+        <a class="m-link" href="#skill-experience-extraction">看样本：专家经验萃取师如何把经验变成资产包 →</a>
+      </div>
+    </div>
+    <p class="method-note wl-animate">同一批真实任务，<span>裸跑 vs 用 Skill</span>；差距不明显，就不值得做成产品。</p>
+  </div>
+</section>
+
+<!-- ───────── 四个样本 ───────── -->
+<section class="wl-section" id="works">
+  <div class="wl-container">
+    <div class="wl-intro wl-animate">
+      <span class="wl-section-label">四个样本</span>
+      <h2 class="wl-title">四个样本，四道工序</h2>
+      <p class="wl-lead">每个样本重点展示其中一道工序，其他工序在详情里也能看到。已上架的可以直接去 SkillHub 安装；内测中的可以申请体验。</p>
+    </div>
+    <div class="works-list">
+
+      <!-- 样本 01 -->
+      <details class="sk-card" id="skill-training-diagnostic" data-slug="training_diagnostic" name="skill-sample">
+        <summary>
+          <span class="sk-meta">
+            <span class="sk-num">01</span>
+            <span class="sk-stage">判断</span>
+            <span class="sk-status published">已上架 · 免费</span></span>
+            <h3 class="sk-name">AI 培训方案助手</h3>
+            <span class="sk-tagline">把「要不要培训、培训什么」从拍脑袋变成五维诊断。</span>
+          <span class="sk-toggle"><span class="t-closed">展开样本详情</span><span class="t-open">收起样本详情</span><span class="ico" aria-hidden="true">+</span></span>
+        </summary>
+        <div class="sk-body">
+          <div class="sk-body-inner">
+            <div class="sk-fields">
+              <div class="sk-field"><h4>适合谁</h4><p>HR、培训负责人、业务负责人。</p></div>
+              <div class="sk-field"><h4>从哪件事开始</h4><p>年度培训计划、培训预算审批、培训后说不清效果。</p></div>
+              <div class="sk-field"><h4>输入 → 输出</h4><p>团队现状与需求 → 可直接向老板汇报的培训方案和课程路线图。</p></div>
+              <div class="sk-field"><h4>你会得到</h4><p>五维诊断 + 分阶段课程路线图：角色×场景覆盖、AI 使用成熟度、培训紧迫度、组织就绪度、知识沉淀能力。</p></div>
+            </div>
+            <div class="sk-boundary"><strong>它不做什么：</strong>不替代培训交付，不承诺培训效果数字，不替你做管理决定。</div>
+            <div class="sk-block"><h4>为什么做这个 Skill</h4><p>很多企业做 AI 培训是「老板说要培训 → 找老师 → 上课 → 结束」。没有诊断，课程和团队现状对不上。把诊断做成 Skill，让 HR 先摸清现状，再决定培训什么。</p></div>
+            <div class="sk-block"><h4>它接住了什么重复工作</h4><ul><li>年度培训需求摸底</li><li>培训方案汇报</li><li>多部门培训协调</li></ul></div>
+            <div class="sk-block"><h4>方法拆解</h4><ol><li>五维诊断：把「感觉」变成可讨论的现状。</li><li>四阶段对话：破冰 → 探路 → 深访 → 收尾，像顾问聊天，不是填表。</li><li>课程匹配：按诊断结果匹配四层课程，不套模板。</li><li>输出路线图：给老板一份能直接汇报的方案。</li></ol></div>
+            <div class="sk-block"><h4>好结果怎么判断</h4><ul><li>五个维度都有结论。</li><li>输出能直接汇报。</li><li>HR 能复述诊断逻辑，课程与诊断结论一一对应。</li></ul></div>
+            <div class="sk-block"><h4>边界与不适用</h4><p>不替代培训交付；不承诺效果数字；不处理涉密信息；管理判断由人负责。</p></div>
+            <div class="sk-block"><h4>证据</h4><p>SkillHub 公开详情页；版本 v1.0.0；2026-08 上架；当前免费提供。版本更新以 SkillHub 详情页为准。</p><div class="sk-evidence"><span>SkillHub 公开页</span><span>v1.0.0</span><span>2026-08 上架</span></div></div>
+            <div class="sk-block"><h4>怎么安装</h4><p>打开 SkillHub 详情页，复制安装指令，在支持 Skill 的 Agent 环境中安装。</p><pre class="sk-cmd"><code id="cmd-training">请根据 https://skillhub.cn/install/skillhub.md，安装 @nexfde/enterprise-ai-training-diagnostic。</code></pre></div>
+            <div class="sk-actions">
+              <a class="wl-btn wl-btn-primary" href="https://skillhub.cn/skills/nexfde/enterprise-ai-training-diagnostic" target="_blank" rel="noopener noreferrer" data-track="skill_hub_training_diagnostic">在 SkillHub 查看详情</a>
+              <button type="button" class="wl-btn wl-btn-outline sk-copy" data-copy-target="cmd-training" data-status-target="copy-status-training" data-track="skill_copy_training_diagnostic">复制安装指令</button>
+              <span class="sk-copy-status" id="copy-status-training" role="status" aria-live="polite"></span>
+            </div>
+            <p class="sk-help">不会安装？<a href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_install_help">说说你的环境，我们给你一条最简路径 →</a></p>
+            <div class="sk-actions"><a class="wl-btn wl-btn-dark" href="#contact" data-track="skill_custom_apply">带一个场景来聊 →</a></div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 样本 02 -->
+      <details class="sk-card" id="skill-ontology" data-slug="ontology" name="skill-sample">
+        <summary>
+          <span class="sk-meta">
+            <span class="sk-num">02</span>
+            <span class="sk-stage">构建</span>
+            <span class="sk-status published">免费版已上架</span></span>
+            <h3 class="sk-name">企业本体构建</h3>
+            <span class="sk-tagline">把散在文档和员工脑子里的业务概念、黑话、规则、权限，整理成 AI 能读懂的「业务说明书」。</span>
+          <span class="sk-toggle"><span class="t-closed">展开样本详情</span><span class="t-open">收起样本详情</span><span class="ico" aria-hidden="true">+</span></span>
+        </summary>
+        <div class="sk-body">
+          <div class="sk-body-inner">
+            <div class="sk-fields">
+              <div class="sk-field"><h4>适合谁</h4><p>AI 负责人、IT、企业架构/知识管理。</p></div>
+              <div class="sk-field"><h4>从哪件事开始</h4><p>要建内部知识库、客服助手或业务智能体，但 AI 听不懂行业黑话、回答无据可查、权限说不清。</p></div>
+              <div class="sk-field"><h4>输入 → 输出</h4><p>业务域访谈与现有文档 → 五层本体（术语/关系/规则/权限/对接）+ 能力问题验收。</p></div>
+              <div class="sk-field"><h4>你会得到</h4><p>术语表、关系图、IF-THEN 规则、权限模型、智能体对接包（上下文/RAG/MCP）。</p></div>
+            </div>
+            <div class="sk-boundary"><strong>它不做什么：</strong>不替代业务专家做判断；不保证一次建完整个企业；不处理涉密数据；不承诺 AI 回答 100% 正确。</div>
+            <div class="sk-block"><h4>为什么做这个 Skill</h4><p>企业上 AI 时，模型不是最缺的，缺的是「企业自己的业务语义」。没有本体，智能体只能猜。</p></div>
+            <div class="sk-block"><h4>它接住了什么重复工作</h4><ul><li>新人培训</li><li>智能体上下文准备</li><li>跨部门术语对齐与权限梳理</li></ul></div>
+            <div class="sk-block"><h4>方法拆解</h4><ol><li>选一个业务域，不贪全。</li><li>访谈 + 文档萃取，收集概念、黑话、规则、权限。</li><li>建五层：术语 → 关系 → 规则 → 权限 → 对接。</li><li>用「能力问题」验收：AI 将来必须答对的问题，逐条测。</li><li>接智能体：上下文包、RAG 索引或 MCP。</li></ol></div>
+            <div class="sk-block"><h4>好结果怎么判断</h4><ul><li>能力问题通过率 ≥80%。</li><li>每个概念有出处。</li><li>权限边界可执行，业务方能用同一套词沟通。</li></ul></div>
+            <div class="sk-block"><h4>边界与不适用</h4><p>不替代专家判断；不覆盖全企业；不处理涉密；不承诺 100% 正确。免费版可安装；企业定制按需沟通。</p></div>
+            <div class="sk-block"><h4>证据</h4><p>SkillHub 公开详情页；版本 v1.0.1；免费版已上架。版本更新以 SkillHub 详情页为准。</p><div class="sk-evidence"><span>SkillHub 公开页</span><span>v1.0.1</span><span>免费版</span></div></div>
+            <div class="sk-block"><h4>怎么安装</h4><p>打开 SkillHub 详情页，复制安装指令，在支持 Skill 的 Agent 环境中安装。</p><pre class="sk-cmd"><code id="cmd-ontology">请根据 https://skillhub.cn/install/skillhub.md，安装 @nexfde/enterprise-ontology。</code></pre></div>
+            <div class="sk-actions">
+              <a class="wl-btn wl-btn-primary" href="https://skillhub.cn/skills/nexfde/enterprise-ontology" target="_blank" rel="noopener noreferrer" data-track="skill_hub_ontology">在 SkillHub 查看详情</a>
+              <button type="button" class="wl-btn wl-btn-outline sk-copy" data-copy-target="cmd-ontology" data-status-target="copy-status-ontology" data-track="skill_copy_ontology">复制安装指令</button>
+              <span class="sk-copy-status" id="copy-status-ontology" role="status" aria-live="polite"></span>
+            </div>
+            <p class="sk-help">不会安装？<a href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_install_help">说说你的环境，我们给你一条最简路径 →</a></p>
+            <div class="sk-actions"><a class="wl-btn wl-btn-dark" href="#contact" data-track="skill_custom_apply">带一个场景来聊 →</a></div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 样本 03 -->
+      <details class="sk-card" id="skill-prompt-ambition" data-slug="prompt_ambition" name="skill-sample">
+        <summary>
+          <span class="sk-meta">
+            <span class="sk-num">03</span>
+            <span class="sk-stage">评测 · 含外部验证</span>
+            <span class="sk-status published">已上架 · 免费</span></span>
+            <h3 class="sk-name">AI 任务升级器</h3>
+            <span class="sk-tagline">布置任务前 1 分钟，把「正确的废话」升级成「让结果发生」的版本。</span>
+          <span class="sk-toggle"><span class="t-closed">展开样本详情</span><span class="t-open">收起样本详情</span><span class="ico" aria-hidden="true">+</span></span>
+        </summary>
+        <div class="sk-body">
+          <div class="sk-body-inner">
+            <div class="sk-fields">
+              <div class="sk-field"><h4>适合谁</h4><p>管理者、知识工作者、经常给 AI 布置任务的人。</p></div>
+              <div class="sk-field"><h4>从哪件事开始</h4><p>让 AI 写方案/做 PPT/写报告，产出漂亮但用不上；任务完成后还要开会返工。</p></div>
+              <div class="sk-field"><h4>输入 → 输出</h4><p>一个模糊任务 → 带目标、专家方法、不合理目标、外部验证的任务书。</p></div>
+              <div class="sk-field"><h4>你会得到</h4><p>5 步升级流程、验证工具速查表、7 条反模式清单、1 分钟快速模式。</p></div>
+            </div>
+            <div class="sk-boundary"><strong>它不做什么：</strong>不替你完成任务；不保证结果一定发生；不替代你的专业判断。</div>
+            <div class="sk-block"><h4>为什么做这个 Skill</h4><p>很多人以为问题是「提示词不够好」，其实是任务只要求「做完」，没要求「让结果发生」。</p></div>
+            <div class="sk-block"><h4>它接住了什么重复工作</h4><ul><li>写方案</li><li>做课件</li><li>布置子任务、准备提案、多智能体协作</li></ul></div>
+            <div class="sk-block"><h4>方法拆解</h4><ol><li>目标上移：从「做一份文档」上移到「让人作出决定」。</li><li>专家方法：要求原始材料、专业工具，而不是模仿语气。</li><li>名词变动词：把交付物改写成 30 分钟内要完成的动作。</li><li>不合理目标：目标 ×10，值得认真争取。</li><li>外部验证：写清楚用什么证据验收，不让 AI 自评。</li></ol></div>
+            <div class="sk-block"><h4>好结果怎么判断</h4><ul><li>任务完成后不需要再开会解释。</li><li>产出能被直接使用或决策。</li><li>有外部证据验收，AI 不能自评。</li></ul></div>
+            <div class="sk-block"><h4>边界与不适用</h4><p>不替你执行；不保证结果；不替代判断；不适用于一次性创意。</p></div>
+            <div class="sk-block"><h4>证据</h4><p>SkillHub 公开详情页；版本 v1.0.0；2026-10 上架；当前免费提供。版本更新以 SkillHub 详情页为准。</p><div class="sk-evidence"><span>SkillHub 公开页</span><span>v1.0.0</span><span>2026-10 上架</span></div></div>
+            <div class="sk-block"><h4>怎么安装</h4><p>打开 SkillHub 详情页，复制安装指令，在支持 Skill 的 Agent 环境中安装。</p><pre class="sk-cmd"><code id="cmd-prompt">请根据 https://skillhub.cn/install/skillhub.md，安装 @nexfde/prompt-ambition-upgrader-v2。</code></pre></div>
+            <div class="sk-actions">
+              <a class="wl-btn wl-btn-primary" href="https://skillhub.cn/skills/nexfde/prompt-ambition-upgrader-v2" target="_blank" rel="noopener noreferrer" data-track="skill_hub_prompt_ambition">在 SkillHub 查看详情</a>
+              <button type="button" class="wl-btn wl-btn-outline sk-copy" data-copy-target="cmd-prompt" data-status-target="copy-status-prompt" data-track="skill_copy_prompt_ambition">复制安装指令</button>
+              <span class="sk-copy-status" id="copy-status-prompt" role="status" aria-live="polite"></span>
+            </div>
+            <p class="sk-help">不会安装？<a href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_install_help">说说你的环境，我们给你一条最简路径 →</a></p>
+            <div class="sk-actions"><a class="wl-btn wl-btn-dark" href="#contact" data-track="skill_custom_apply">带一个场景来聊 →</a></div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 样本 04 -->
+      <details class="sk-card" id="skill-experience-extraction" data-slug="experience_extraction" name="skill-sample">
+        <summary>
+          <span class="sk-meta">
+            <span class="sk-num">04</span>
+            <span class="sk-stage">封装</span>
+            <span class="sk-status beta">内测中</span></span>
+            <h3 class="sk-name">专家经验萃取师</h3>
+            <span class="sk-tagline">聊 60-75 分钟，把一个关键事件萃取成五张经验卡和一个可复用的资产包。</span>
+          <span class="sk-toggle"><span class="t-closed">展开样本详情</span><span class="t-open">收起样本详情</span><span class="ico" aria-hidden="true">+</span></span>
+        </summary>
+        <div class="sk-body">
+          <div class="sk-body-inner">
+            <div class="sk-fields">
+              <div class="sk-field"><h4>适合谁</h4><p>业务专家、管理者、培训/交付团队、想把经验产品化的个人专家。</p></div>
+              <div class="sk-field"><h4>从哪件事开始</h4><p>老师傅要退休/离职，经验带不走；课程讲不出细节；客户看不见你的方法；AI 用不上你的判断。</p></div>
+              <div class="sk-field"><h4>输入 → 输出</h4><p>一个真实关键事件 → 五卡（案例/决策/方法/风险/偏好）+ 资产包草稿 + 30/60/90 天建议。</p></div>
+              <div class="sk-field"><h4>你会得到</h4><p>五张经验卡、资产包结构、覆盖表、验证请求；可映射成 Skill、课程、解决方案或团队 SOP。</p></div>
+            </div>
+            <div class="sk-boundary"><strong>它不做什么：</strong>不编造经验/数字/案例；不处理涉密信息；不承诺收益或上架；不替代专家本人做商业决策。</div>
+            <div class="sk-block"><h4>为什么做这个 Skill</h4><p>专家不是没经验，而是经验停留在「知道但说不清」。AI 可以引导萃取，但专家本人确认是不可替代的质量闸门。</p></div>
+            <div class="sk-block"><h4>它接住了什么重复工作</h4><ul><li>项目复盘</li><li>带教素材、课程开发</li><li>解决方案封装、专家访谈</li></ul></div>
+            <div class="sk-block"><h4>方法拆解</h4><ol><li>选关键事件：判断起了作用、结果有起伏的那一次。</li><li>走时间线：用原话复述，补客观时间线和当时的认知状态。</li><li>挖五卡：案例、决策、方法、风险、偏好；关键点至少追问两次。</li><li>资产化映射：最适合变成 Skill、课程、解决方案，还是团队 SOP。</li><li>专家确认：AI 只做第一稿，专家逐卡确认。</li></ol></div>
+            <div class="sk-block"><h4>好结果怎么判断</h4><ul><li>五卡齐全且有原话/置信度。</li><li>专家本人确认。</li><li>别人能接住，30 天能落地一件。</li></ul></div>
+            <div class="sk-block"><h4>边界与不适用</h4><p>不编造；不涉密；不承诺收益；不替代专家判断；内测中，不承诺开放日期。</p></div>
+            <div class="sk-block"><h4>状态</h4><p>专家智能体包 v1.1.3 已就绪，尚未公开上架。目前只开放内测申请，不提供安装指令，不承诺开放日期。</p><div class="sk-evidence"><span>专家智能体包 v1.1.3</span><span>内测中</span><span>无公开安装链接</span></div></div>
+            <div class="sk-actions">
+              <a class="wl-btn wl-btn-primary" href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_beta_apply">申请内测</a>
+              <a class="wl-btn wl-btn-outline" href="mailto:Lu@NexFDE.com?subject=%E7%94%B3%E8%AF%B7%E4%B8%93%E5%AE%B6%E7%BB%8F%E9%AA%8C%E8%90%83%E5%8F%96%E5%B8%88%E5%86%85%E6%B5%8B" data-track="skill_expert_apply">邮件咨询</a>
+            </div>
+            <p class="sk-help">提交内测申请时，请注明「申请专家经验萃取师内测」。</p>
+            <div class="sk-actions"><a class="wl-btn wl-btn-dark" href="#contact" data-track="skill_custom_apply">带一个场景来聊 →</a></div>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 怎么调用 ───────── -->
+<section class="wl-section wl-section-alt" id="install">
+  <div class="wl-container">
+    <div class="wl-intro center wl-animate">
+      <span class="wl-section-label">怎么调用</span>
+      <h2 class="wl-title">已上架的直接装，内测的先申请</h2>
+      <p class="wl-lead">不把安装步骤藏在长文里。三种状态，三条清楚的路径。</p>
+    </div>
+    <div class="install-grid">
+      <div class="install-card ready wl-animate">
+        <span class="i-tag">已上架</span>
+        <h3>去 SkillHub 安装</h3>
+        <p>打开详情页，复制安装指令，在支持 Skill 的 Agent 环境中安装。当前免费提供，具体以 SkillHub 详情页为准。</p>
+      </div>
+      <div class="install-card beta wl-animate">
+        <span class="i-tag">内测中</span>
+        <h3>申请内测</h3>
+        <p>专家经验萃取师目前只开放内测申请。不展示安装指令，不承诺开放日期；有可用版本时按申请顺序联系。</p>
+      </div>
+      <div class="install-card project wl-animate">
+        <span class="i-tag">客户项目中</span>
+        <h3>带场景来聊</h3>
+        <p>有些 Skill 在客户项目中运行，不在公开页展示。你带一个真实场景来，我们先判断值不值得做成 Skill。</p>
+      </div>
+    </div>
+    <div class="install-steps">
+      <div class="install-step wl-animate"><span class="n">1</span><div><h4>打开详情页</h4><p>在 SkillHub 查看这个 Skill 的说明、版本和边界。</p></div></div>
+      <div class="install-step wl-animate"><span class="n">2</span><div><h4>复制安装指令</h4><p>点「复制安装指令」，或在详情页复制 SkillHub 提供的安装 prompt。</p></div></div>
+      <div class="install-step wl-animate"><span class="n">3</span><div><h4>在 Agent 环境安装</h4><p>按 SkillHub 安装说明执行；不会安装可以申请协助。</p></div></div>
+    </div>
+    <p class="sk-help" style="text-align:center;margin-top:22px">安装需要支持 Skill 的 Agent 环境；不会安装？<a href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_install_help">说说你的环境，我们给你一条最简路径 →</a></p>
+  </div>
+</section>
+
+<!-- ───────── 从 Skill 到专家智能体 ───────── -->
+<section class="wl-section" id="agent">
+  <div class="wl-container">
+    <div class="wl-intro center wl-animate">
+      <span class="wl-section-label">从 Skill 到专家智能体</span>
+      <h2 class="wl-title">工具解决任务，顾问参与判断</h2>
+      <p class="wl-lead">Skill 和专家智能体不是互相替代，而是两层能力。</p>
+    </div>
+    <div class="agent-grid">
+      <div class="agent-col wl-animate">
+        <h3>Skill</h3>
+        <div class="a-sub">可安装的能力包</div>
+        <p>解决一类明确任务，输入输出可验收。适合高频、重复、有判断标准的工作。</p>
+        <ul>
+          <li>有触发条件、输入契约、执行步骤、输出规格</li>
+          <li>能被安装、复用、版本迭代</li>
+          <li>边界写清楚，知道什么情况下会失效</li>
+        </ul>
+      </div>
+      <div class="agent-col wl-animate">
+        <h3>专家智能体</h3>
+        <div class="a-sub">带角色、流程和判断方法的顾问</div>
+        <p>适合开放式、需要追问和判断的场景。它不是一段提示词，而是一套持续工作的角色与资产。</p>
+        <ul>
+          <li>有角色设定、对话流程、方法论和资产包</li>
+          <li>能追问、能判断、能陪你把一件事聊透</li>
+          <li>可以调用 Skill 来完成其中的明确任务</li>
+        </ul>
+      </div>
+    </div>
+    <div class="agent-highlight wl-animate">
+      <div>
+        <h3>专家经验萃取师 · 内测中</h3>
+        <p>聊 60-75 分钟，把一个关键事件萃取成五张经验卡和一个可复用的资产包。适合业务专家、管理者、培训/交付团队。专家智能体包 v1.1.3 已就绪，尚未公开上架。</p>
+      </div>
+      <a class="wl-btn wl-btn-primary" href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_beta_apply">申请专家智能体内测</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 30 秒判断 ───────── -->
+<section class="wl-section wl-section-alt" id="check">
+  <div class="wl-container">
+    <div class="wl-intro wl-animate">
+      <span class="wl-section-label">30 秒判断</span>
+      <h2 class="wl-title">你的任务值不值得做成 Skill？</h2>
+      <p class="wl-lead">勾选符合的项。四个都符合，通常值得先做一个 2 周试点；不到两个，先别急着封装。</p>
+    </div>
+    <div class="check-wrap">
+      <div class="check-list wl-animate">
+        <label class="check-item"><input type="checkbox" name="check" value="repeat"><span>这件事每周/每月反复发生，不是一次性任务。</span></label>
+        <label class="check-item"><input type="checkbox" name="check" value="structure"><span>输入材料能说清楚，每次差不多，不需要从头解释背景。</span></label>
+        <label class="check-item"><input type="checkbox" name="check" value="judge"><span>输出好坏能被业务方判断，错了能发现。</span></label>
+        <label class="check-item"><input type="checkbox" name="check" value="better"><span>你们有比通用 AI 更好的做法，值得被固定下来。</span></label>
+      </div>
+      <div class="check-panel wl-animate">
+        <h3>看看你的结果</h3>
+        <p>这不是评分，只是一个开工前的判断。勾选后点下面按钮。</p>
+        <button type="button" class="wl-btn wl-btn-primary" id="checkBtn" data-track="skill_check">看看结果</button>
+        <div class="check-result" id="checkResult" role="status" aria-live="polite"></div>
+        <div id="checkCta" style="display:none;margin-top:16px">
+          <a class="wl-btn wl-btn-dark" href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_custom_apply">带一个场景来聊 →</a>
+        </div>
+        <p class="check-note">本页自测只在你的浏览器里计算，不上传任何数据。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 适合谁 / 不适合谁 ───────── -->
+<section class="wl-section" id="fit">
+  <div class="wl-container">
+    <div class="wl-intro center wl-animate">
+      <span class="wl-section-label">适合谁</span>
+      <h2 class="wl-title">先看看这是不是你需要的</h2>
+      <p class="wl-lead">我们更愿意把时间花在合适的场景上，也不想让你带着错误预期开始。</p>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-col good wl-animate">
+        <h3>适合</h3>
+        <ul>
+          <li>企业 AI 负责人：要判断哪些工作值得做成 Skill。</li>
+          <li>HR/培训负责人：要把培训需求从感觉变成诊断。</li>
+          <li>业务专家：要把隐性经验变成可复用资产。</li>
+          <li>交付团队：要把重复交付动作标准化。</li>
+          <li>想把经验产品化的个人专家。</li>
+        </ul>
+      </div>
+      <div class="fit-col bad wl-animate">
+        <h3>不适合</h3>
+        <ul>
+          <li>找提示词包的人：这里不是提示词合集。</li>
+          <li>一次性任务：不值得封装。</li>
+          <li>要求站内直接试用的人：这里不提供在线试用，已上架的走 SkillHub 安装。</li>
+          <li>想找「万能助手」的人：每个 Skill 都有明确边界。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 边界与原则 ───────── -->
+<section class="wl-section principles" id="principles">
+  <div class="wl-container">
+    <div class="wl-intro wl-animate">
+      <span class="wl-section-label">边界与原则</span>
+      <h2 class="wl-title">我们不做万能助手</h2>
+      <p class="wl-lead">每个 Skill 都有明确失效场景。把边界写出来，比把能力说大更重要。</p>
+    </div>
+    <div class="principle-grid">
+      <div class="principle wl-animate"><div class="p-num">原则 01</div><h3>不做万能助手</h3><p>每个 Skill 都有明确失效场景，边界写进说明，不用「什么都能做」来包装。</p></div>
+      <div class="principle wl-animate"><div class="p-num">原则 02</div><h3>不编造数据</h3><p>没有真实评测就不写数字；不写下载量、客户数、效率提升百分比。</p></div>
+      <div class="principle wl-animate"><div class="p-num">原则 03</div><h3>人负责判断</h3><p>AI 给初稿，业务方做决定；专家本人确认不可替代。</p></div>
+      <div class="principle wl-animate"><div class="p-num">原则 04</div><h3>数据有边界</h3><p>公开 Skill 不接触客户敏感数据；企业定制涉及数据时单独约定。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── FAQ ───────── -->
+<section class="wl-section" id="faq">
+  <div class="wl-container">
+    <div class="wl-intro center wl-animate">
+      <span class="wl-section-label">常见问题</span>
+      <h2 class="wl-title">关于这些 Skill，你可能还想知道</h2>
+      <p class="wl-lead">如果下面没有回答你的问题，直接带场景来聊。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">这些 Skill 是免费的吗？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>目前展示的 3 个已上架 Skill 免费提供，具体以 SkillHub 详情页为准。企业定制、培训与陪跑服务按正式合作方式启动，不做免费体验或价格优惠。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">我怎么安装和使用？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>打开 SkillHub 详情页，复制安装指令，在支持 Skill 的 Agent 环境中安装。不会安装可以提交你的场景，我们给你一条最简路径。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">我的工作适合做成 Skill 吗？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>用页面上的 30 秒判断先自测。4 个问题都答「是」，通常值得先做一个 2 周试点。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Skill 和提示词模板有什么区别？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>提示词模板是一段文字；Skill 有触发条件、输入契约、执行步骤、输出规格和边界声明，能被安装、复用和迭代。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Skill 和专家智能体有什么区别？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>Skill 解决一类明确任务，输入输出可验收；专家智能体带角色、对话流程和判断方法，适合开放式、需要追问的场景。专家智能体可以调用 Skill。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">你们能帮我把自己的经验做成 Skill 吗？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>可以。先带一个真实场景来聊，我们先判断值不值得做，再决定是做成 Skill、专家智能体，还是先整理成 SOP。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">内测中的 Skill 什么时候能用？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>目前不承诺具体日期。内测申请会进入优先沟通名单，有可用版本时按申请顺序联系。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">我的数据会被上传吗？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>页面上的 30 秒判断只在浏览器里计算；安装后的 Skill 在你的 Agent 环境里运行；企业定制涉及数据时单独约定边界。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">这些 Skill 是 WorkBuddy 官方出的吗？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>不是。由 WorkBuddyLink 生态专家团队构建；WorkBuddy 是腾讯的产品，我们是社区生态服务伙伴，不是官方。</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">可以定制行业版吗？<span class="faq-ico"></span></div>
+        <div class="faq-a"><p>可以。行业差异主要在术语、规则和权限；先选一个业务域做样板，再复制到其他域。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 最终 CTA ───────── -->
+<section class="final-cta" id="contact">
+  <div class="wl-container wl-animate">
+    <h2>你手上有没有一件反复发生、每次都要从头做的事？</h2>
+    <p>把它带来，我们先判断值不值得做成 Skill，再决定怎么做。</p>
+    <div class="hero-ctas">
+      <a class="wl-btn wl-btn-primary" href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnoqahsoNybEMbgF8sbM54Dc" target="_blank" rel="noopener" data-track="skill_custom_apply">带一个重复工作来聊</a>
+      <a class="wl-btn wl-btn-ghost" href="https://skillhub.cn/skills/nexfde/prompt-ambition-upgrader-v2" target="_blank" rel="noopener noreferrer" data-track="skill_try_free">先试一个免费的</a>
+    </div>
+    <p class="start-individual">也可以直接联系：<a href="mailto:Lu@NexFDE.com">Lu@NexFDE.com</a></p>
+  </div>
+</section>
+
+<!-- ───────── Footer ───────── -->
+<footer class="footer">
+  <div class="wl-container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#101E26"/><circle cx="10" cy="16" r="4.5" fill="#28b894"/><circle cx="22" cy="16" r="4.5" fill="#E8590C"/><path d="M14.5 16h3" stroke="#D8E2DE" stroke-width="1.6"/></svg>
+        </span>
+        <span>WorkBuddy<span style="color:var(--teal)">Link</span></span>
+      </a>
+      <p>把 WorkBuddy 的产品能力，变成企业真正可落地的业务方案。基于官方产品与 FDE 交付支持，帮助企业完成 AI 认知对齐、场景验证、部署实施与持续陪跑，也帮助渠道伙伴实现联合增长。</p>
+      <p class="footer-slogan">Build with WorkBuddy. Grow through Link.<span class="footer-philosophy">开放协作 · 实践落地 · 彼此成就 · 长期生长</span></p>
+    </div>
+    <div>
+      <h4>选型指南</h4>
+      <ul class="footer-links">
+        <li><a href="choose-workbuddy-provider.html">WorkBuddy 服务商怎么选</a></li>
+        <li><a href="workbuddy-enterprise-vs-personal.html">企业版和个人版有什么区别</a></li>
+        <li><a href="enterprise-ai-budget.html">企业落地 AI 一年成本预算</a></li>
+        <li><a href="ai-office-selection.html">AI 办公产品选型对比框架</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>快速入口</h4>
+      <ul class="footer-links">
+        <li><a href="index.html#services">企业服务</a></li>
+        <li><a href="training.html">培训课程</a></li>
+        <li><a href="https://handbook.workbuddylink.com/" target="_blank" rel="noopener" data-track="handbook_footer">生意手册（个人指南）</a></li>
+        <li><a href="index.html#method">落地方式</a></li>
+        <li><a href="index.html#partner">合作伙伴</a></li>
+        <li><a href="solution-partner.html" data-track="solution_partner_footer">解决方案共创</a></li>
+        <li><a href="skills.html" data-track="skill_footer">Skill 作品集</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </div>
+    <div class="footer-gov">
+      <h4>政务知识库 · 免费自学入口</h4>
+      <p class="fg-desc">面向公务员的开源知识库：三分钟上手、10+ 部门场景矩阵、可复制提示词模板，长期免费开放。</p>
+      <a href="gov.html" class="footer-gov-btn" data-track="gov_kb">进入政务知识库 →</a>
+      <p class="fg-note">帮助政务伙伴用好 WorkBuddy，更好地服务企业，也把更多时间留给服务群众。</p>
+    </div>
+  </div>
+  <div class="wl-container footer-bottom">
+    <span>© 2026 WorkBuddyLink · NexFDE 生态入口</span>
+    <span>本站内容受版权保护，未经授权禁止抓取、复制或用于模型训练</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 事件上报：与 assets/wbl-track.js 同端点，用于 details / 自测等非点击动作 */
+  function track(name){
+    try{
+      if(navigator.sendBeacon){
+        navigator.sendBeacon('https://stats.workbuddylink.com/api/evt?n='+encodeURIComponent(name)+'&p='+encodeURIComponent(location.pathname));
+      }
+    }catch(e){}
+  }
+
+  /* Nav toggle */
+  var nav=document.getElementById('nav');
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+  if(navLinks){
+    navLinks.addEventListener('click',function(e){
+      if(e.target.closest('a')){nav.classList.remove('open');if(navToggle)navToggle.setAttribute('aria-expanded','false');}
+    });
+  }
+  var navCta=document.querySelector('.nav-cta');
+  if(navCta){navCta.addEventListener('click',function(){nav.classList.remove('open');if(navToggle)navToggle.setAttribute('aria-expanded','false');});}
+
+  /* Scroll reveal */
+  var revealEls=document.querySelectorAll('.wl-animate');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}});
+    },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){io.observe(el);});
+  }else{revealEls.forEach(function(el){el.classList.add('visible');});}
+
+  /* FAQ accordion */
+  var faqs=document.querySelectorAll('.faq-item');
+  faqs.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    if(!q||!a)return;
+    q.addEventListener('click',function(){
+      var wasOpen=item.classList.contains('open');
+      faqs.forEach(function(i){
+        i.classList.remove('open');
+        var ia=i.querySelector('.faq-a');
+        if(ia)ia.style.maxHeight=null;
+      });
+      if(!wasOpen){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+    });
+  });
+
+  /* Details：互斥、深链、展开埋点 */
+  var cards=document.querySelectorAll('details.sk-card');
+  cards.forEach(function(card){
+    card.addEventListener('toggle',function(){
+      if(card.open){
+        cards.forEach(function(other){if(other!==card)other.open=false;});
+        track('skill_open_'+card.getAttribute('data-slug'));
+        if(history.replaceState){history.replaceState(null,'','#'+card.id);}
+      }
+    });
+  });
+  if(location.hash){
+    try{
+      var target=document.querySelector(location.hash);
+      if(target&&target.tagName==='DETAILS'){
+        target.open=true;
+        setTimeout(function(){target.scrollIntoView({block:'start'});},60);
+      }
+    }catch(e){}
+  }
+
+  /* 复制安装指令 */
+  document.querySelectorAll('.sk-copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var target=document.getElementById(btn.getAttribute('data-copy-target'));
+      if(!target)return;
+      var text=target.textContent.trim();
+      var status=document.getElementById(btn.getAttribute('data-status-target'));
+      var original=btn.textContent;
+      function done(ok){
+        if(status)status.textContent=ok?'已复制':'请手动选择上方指令复制';
+        if(ok){btn.textContent='已复制';setTimeout(function(){btn.textContent=original;},1600);}
+      }
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.top='-1000px';
+        document.body.appendChild(ta);ta.select();
+        var ok=false;
+        try{ok=document.execCommand('copy');}catch(e){ok=false;}
+        document.body.removeChild(ta);done(ok);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){done(true);},fallback);
+      }else{fallback();}
+    });
+  });
+
+  /* 30 秒判断 */
+  var checkBtn=document.getElementById('checkBtn');
+  if(checkBtn){
+    checkBtn.addEventListener('click',function(){
+      var boxes=document.querySelectorAll('.check-item input');
+      var n=0;
+      boxes.forEach(function(b){if(b.checked)n++;});
+      var result=document.getElementById('checkResult');
+      var cta=document.getElementById('checkCta');
+      var html,evt;
+      if(n===4){
+        html='<strong>值得做成 Skill。</strong>建议先选一个场景，用 2 周跑一个小试点，再决定要不要产品化。';
+        evt='skill_check_4yes';
+      }else if(n>=2){
+        html='<strong>先补两项。</strong>把输入/输出说清楚，或先定验收标准；否则做出来也很难用。';
+        evt='skill_check_2_3';
+      }else{
+        html='<strong>先别做 Skill。</strong>先把流程跑顺、把判断标准说清楚，再考虑封装。';
+        evt='skill_check_0_1';
+      }
+      if(result){result.innerHTML=html;result.classList.add('show');}
+      if(cta)cta.style.display='block';
+      track(evt);
+    });
+  }
+})();
+</script>
+
+</body>
+</html>

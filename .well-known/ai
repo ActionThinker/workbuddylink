@@ -6,7 +6,8 @@
       "B2B 增长型入口站",
       "企业合作咨询入口",
       "渠道合作申请入口",
-      "WorkBuddy 生态能力与 FDE 交付网络连接"
+      "WorkBuddy 生态能力与 FDE 交付网络连接",
+      "Skill 作品集与安装入口"
     ],
     "contentEndpoints": [
       { "path": "/llms.txt", "description": "AI Agent 站点摘要" },

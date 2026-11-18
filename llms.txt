@@ -75,6 +75,16 @@ WorkBuddyLink 是 WorkBuddy 社区生态服务伙伴的一员，依托官方产�
 - 知识库与培训互补：免费自学起步，需要集中培训时走政务 AI 培训邀约（培训页政务专项）
 - GitHub 仓库：github.com/ActionThinker/gov-workbuddy
 
+## Skill 作品集（页面 skills.html，2026-11-19 上线）
+- 定位：WorkBuddyLink 生态专家团队的方法论样本库，不是 Skill 商店；展示 4 个精选样本，覆盖判断、构建、评测、封装四道工序
+- 样本 01 判断：AI 培训方案助手——企业 AI 培训需求五维诊断 → 可直接汇报的培训方案与课程路线图；已上架，当前免费；https://skillhub.cn/skills/nexfde/enterprise-ai-training-diagnostic
+- 样本 02 构建：企业本体构建——业务概念/行业黑话/规则/权限 → AI 能读懂的「业务说明书」；免费版已上架；https://skillhub.cn/skills/nexfde/enterprise-ontology
+- 样本 03 评测：AI 任务升级器——布置任务前 1 分钟，把模糊任务升级成「让结果发生」的版本；已上架，当前免费；https://skillhub.cn/skills/nexfde/prompt-ambition-upgrader-v2
+- 样本 04 封装：专家经验萃取师——60-75 分钟萃取关键事件 → 五卡 + 资产包；内测中，无公开安装链接
+- 四道工序：判断（值不值得做）→ 构建（拆成可执行流程）→ 评测（真实任务验收）→ 封装（有说明/示例/版本/边界）
+- 调用：已上架样本在 SkillHub 详情页复制安装指令，在支持 Skill 的 Agent 环境中安装；内测样本申请；企业定制按需沟通
+- 边界：不做商店、不展示下载量/评分、不承诺收益；企业定制/培训/陪跑不做免费体验或价格优惠
+
 ## 落地方式（三步）
 1. 先判断场景 → 2. 再设计路径 → 3. 最后承接交付（FDE 交付网络统一承接）
 
