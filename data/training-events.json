@@ -150,6 +150,25 @@
       "note": "AI 智能体搭建工作坊"
     },
     {
+      "slug": "2026-05-ent-zhizaohangye",
+      "type": "enterprise",
+      "tag": "制造行业 · 岗位智能体搭建",
+      "title": "企业版 WorkBuddy 实战训练营",
+      "industry": "制造行业",
+      "date": "2026-05",
+      "location": "",
+      "scale": "30 人",
+      "status": "delivered",
+      "reportUrl": "",
+      "reportSource": "",
+      "photos": [
+        "assets/training/2026-05-ent-zhizaohangye/web/photo-01.webp",
+        "assets/training/2026-05-ent-zhizaohangye/web/photo-02.webp",
+        "assets/training/2026-05-ent-zhizaohangye/web/photo-03.webp"
+      ],
+      "note": "搭建岗位智能体"
+    },
+    {
       "slug": "2026-05-ent-finance-office",
       "type": "enterprise",
       "tag": "金融服务 · AI+办公",
